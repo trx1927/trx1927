@@ -6,10 +6,11 @@
 ---
 
 ### 🔗 Official Entry Points (官方入口)
-* 🌐 **Official Website (官方网站)**: [https://trx1927.shop](https://trx1927.shop)
-* 🤖 **24/7 Telegram Energy Bot (电报自动机器人)**: [@trx1927bot](https://t.me)
-* 📄 **GitHub Pages Mirror (静态镜像文档)**: [https://github.io](https://github.io)
-* 💻 **Core Repository (核心开源工具库)**: [TRON-Energy-Rental-TRX1927](https://github.com)
+* 🌐 **Official Website (官方网站)**: https://trx1927.shop
+* 🤖 **24/7 Telegram Energy Bot (电报自动机器人)**: https://t.me
+* 📄 **GitHub Pages Mirror (静态镜像文档)**: https://github.io
+* 💻 **Core Repository (核心开源工具库)**: https://github.com
+
 
 ---
 
